@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Neythan App</string>
+    <string name="chat_hint">Digite sua mensagem aqui...</string>
+    <string name="send_button">Enviar</string>
+    <string name="personality_professor">Professor</string>
+    <string name="personality_amigavel">Amigável</string>
+    <string name="personality_paquerador">Paquerador</string>
+    <string name="personality_filosofo">Filósofo</string>
+    <string name="language_pt">Português</string>
+    <string name="language_en">Inglês</string>
+    <string name="language_es">Espanhol</string>
+    <string name="language_ja">Japonês</string>
+    <string name="voice_enabled">Voz ativada</string>
+    <string name="history">Histórico</string>
+    <string name="settings">Configurações</string>
+    <string name="clear_history">Limpar histórico</string>
+    <string name="loading">Carregando...</string>
+    <string name="error">Erro ao conectar</string>
+    <string name="retry">Tentar novamente</string>
+</resources>
